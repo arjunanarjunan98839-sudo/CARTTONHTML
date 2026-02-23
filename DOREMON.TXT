@@ -1,4 +1,4 @@
-<CENTER>
-<H1>DOREMON</H1>
-</CENTER>
-<HR>
+<center>
+<h1>doremon</h1>
+</center>
+<hr>
